@@ -1,93 +1,221 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nama Kamu — Portofolio</title>
+  <meta name="description" content="Portofolio Muhammad Ikhwan Dwiyana — Electronics Hardware Engineer specializing in PCB Design, Hardware RnD, IoT, and Medical Devices." />
+  <title>Muhammad Ikhwan Dwiyana — Electronics Hardware Engineer</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="nav">
+  <header class="nav" id="top">
     <div class="container nav-inner">
-      <a href="#" class="logo">NamaKamu<span>.</span></a>
-      <nav class="nav-links">
-        <a href="#tentang">Tentang</a>
-        <a href="#proyek">Proyek</a>
-        <a href="#kontak">Kontak</a>
+      <a href="#top" class="logo">Ikhwan<span>.</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
       </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle light/dark theme" title="Toggle theme">
+          <span class="theme-icon" id="themeIcon">☀️</span>
+        </button>
+        <button class="icon-btn menu-btn" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
     </div>
   </header>
 
   <main>
     <section class="hero container">
-      <p class="badge">Tersedia untuk proyek freelance &amp; kolaborasi</p>
-      <h1>Halo, saya <span class="accent">Nama Kamu</span>.<br />Web Developer &amp; UI Designer.</h1>
-      <p class="subtitle">
-        Saya membangun website yang cepat, responsif, dan mudah digunakan—dari landing page hingga aplikasi web modern.
-      </p>
-      <div class="hero-actions">
-        <a href="#proyek" class="btn primary">Lihat Proyek</a>
-        <a href="#kontak" class="btn secondary">Hubungi Saya</a>
-      </div>
-    </section>
-
-    <section id="tentang" class="section container">
-      <h2>Tentang Saya</h2>
-      <div class="about-grid">
-        <p>
-          Saya adalah pengembang web yang fokus pada pengalaman pengguna dan kode yang bersih.
-          Terbiasa bekerja dengan HTML, CSS, JavaScript, serta framework modern seperti React dan Next.js.
+      <div class="hero-content">
+        <p class="badge">Available for Hardware RnD &amp; PCB Design Projects</p>
+        <h1>Hi, I'm <span class="accent">Muhammad Ikhwan Dwiyana</span>.<br />Electronics Hardware Engineer.</h1>
+        <p class="subtitle">
+          Designing reliable, compact, and robust electronics hardware for robotics, IoT systems, and medical devices—from schematic &amp; PCB layout to prototyping.
         </p>
-        <div class="skills">
-          <span>HTML &amp; CSS</span>
-          <span>JavaScript</span>
-          <span>React / Next.js</span>
-          <span>UI/UX Design</span>
-          <span>Git &amp; GitHub</span>
-          <span>Tailwind CSS</span>
+        <div class="hero-actions">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="Portofolio_Muhammad_Ikhwan_Dwiyana.pdf" download class="btn secondary">Download PDF Portfolio</a>
+          <a href="#contact" class="btn ghost">Contact Me</a>
         </div>
       </div>
     </section>
 
-    <section id="proyek" class="section container">
-      <h2>Proyek Pilihan</h2>
+    <section id="about" class="section container">
+      <div class="section-header">
+        <h2>About Me</h2>
+        <p class="section-sub">Background, tools, and academic foundation</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Hardware Engineer experienced in designing and developing electronics hardware for various applications, including robotics, IoT systems, and medical devices.
+          </p>
+          <p>
+            Proficient in PCB design using <strong>Autodesk Eagle</strong>, <strong>EasyEDA</strong>, and <strong>KiCad</strong>. Experienced with microcontroller platforms including <strong>Arduino</strong>, <strong>ESP32</strong>, <strong>STM32</strong>, <strong>nRF52</strong>, and <strong>Raspberry Pi</strong>.
+          </p>
+          <div class="tools-chips">
+            <span>Autodesk Eagle</span>
+            <span>EasyEDA</span>
+            <span>KiCad</span>
+            <span>ESP32</span>
+            <span>STM32</span>
+            <span>Raspberry Pi</span>
+            <span>nRF52</span>
+            <span>Arduino</span>
+          </div>
+        </div>
+
+        <aside class="edu-card">
+          <div class="edu-label">Education</div>
+          <h3>Bachelor of Electronics Engineering Education</h3>
+          <p class="edu-school">Universitas Negeri Yogyakarta</p>
+          <div class="edu-meta">
+            <span>2018 – 2023</span>
+            <span class="gpa">GPA: 3.59 / 4.00</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="skills" class="section container">
+      <div class="section-header">
+        <h2>Skill Abilities</h2>
+        <p class="section-sub">Core engineering capabilities</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-top">
+            <h3>PCB Design</h3>
+            <span class="skill-pct">90%</span>
+          </div>
+          <p>Analog, Digital, Isolated System</p>
+          <div class="progress-bar"><div class="progress-fill" style="width: 90%"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-top">
+            <h3>Hardware RnD</h3>
+            <span class="skill-pct">85%</span>
+          </div>
+          <p>Reliable, Compact, Robust Product</p>
+          <div class="progress-bar"><div class="progress-fill" style="width: 85%"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-top">
+            <h3>Wiring &amp; Soldering</h3>
+            <span class="skill-pct">80%</span>
+          </div>
+          <p>Various SMD, THT, Wire Harness</p>
+          <div class="progress-bar"><div class="progress-fill" style="width: 80%"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-top">
+            <h3>Reverse Engineering</h3>
+            <span class="skill-pct">80%</span>
+          </div>
+          <p>Data Sniffing, Workflow &amp; Sensor Identification</p>
+          <div class="progress-bar"><div class="progress-fill" style="width: 80%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <div class="section-header projects-header">
+        <div>
+          <h2>Featured Projects</h2>
+          <p class="section-sub">Selected PCB &amp; hardware engineering works</p>
+        </div>
+        <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="medical">Medical</button>
+          <button class="filter-btn" data-filter="iot">IoT &amp; Sensor</button>
+          <button class="filter-btn" data-filter="embedded">Embedded</button>
+        </div>
+      </div>
+
       <div class="projects-grid">
-        <article class="card">
-          <div class="card-tag">Web App</div>
-          <h3>TaskFlow — Manajemen Tugas</h3>
-          <p>Aplikasi pencatat tugas harian dengan fitur filter prioritas, mode gelap, dan penyimpanan lokal.</p>
-          <div class="card-links">
-            <a href="#" target="_blank" rel="noopener">Demo &rarr;</a>
-            <a href="#" target="_blank" rel="noopener">GitHub</a>
+        <article class="card" data-category="medical">
+          <div class="card-tag">Medical</div>
+          <h3>Main PCB for WISH Health Kiosk</h3>
+          <p>Health monitoring device capable of measuring up to 8 health parameters. Features an isolated system, dedicated power distribution, and individual control managed by a Raspberry Pi 4.</p>
+          <div class="card-tech">
+            <span>Raspberry Pi 4</span>
+            <span>Isolated System</span>
+            <span>Power Distribution</span>
           </div>
         </article>
 
-        <article class="card">
-          <div class="card-tag">Landing Page</div>
-          <h3>Kopi Nusantara</h3>
-          <p>Website profil kedai kopi lokal dengan katalog menu interaktif dan integrasi pemesanan WhatsApp.</p>
-          <div class="card-links">
-            <a href="#" target="_blank" rel="noopener">Demo &rarr;</a>
-            <a href="#" target="_blank" rel="noopener">GitHub</a>
+        <article class="card" data-category="medical">
+          <div class="card-tag">Medical</div>
+          <h3>Main PCB for WISH Health Kiosk Simple</h3>
+          <p>Simple version of the WISH Health Kiosk measuring up to 8 health parameters with an isolated system, dedicated power distribution, and an Android device based on Rockchip RK3288.</p>
+          <div class="card-tech">
+            <span>Rockchip RK3288</span>
+            <span>Isolated System</span>
+            <span>Medical Device</span>
           </div>
         </article>
 
-        <article class="card">
-          <div class="card-tag">UI Design</div>
-          <h3>FinanceTrack Dashboard</h3>
-          <p>Desain dan prototipe dashboard keuangan pribadi dengan visualisasi grafik pengeluaran bulanan.</p>
-          <div class="card-links">
-            <a href="#" target="_blank" rel="noopener">Demo &rarr;</a>
-            <a href="#" target="_blank" rel="noopener">GitHub</a>
+        <article class="card" data-category="medical">
+          <div class="card-tag">Reverse Engineering</div>
+          <h3>PCB for Medical Devices Data Sniffing</h3>
+          <p>Compact PCB designed to fit inside a battery compartment, reading data transmitted to flash memory and buzzer patterns with voltage and data isolation to prevent interference.</p>
+          <div class="card-tech">
+            <span>Data Sniffing</span>
+            <span>Voltage Isolation</span>
+            <span>Compact PCB</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="embedded">
+          <div class="card-tag">Embedded</div>
+          <h3>PCB for Hotkey Button Module</h3>
+          <p>GPIO expander module for hotkey buttons based on PCF8574. Supports 5 buttons, 3 optional pull-up/pull-down pins, I2C address selector, and 3–5V operation.</p>
+          <div class="card-tech">
+            <span>PCF8574</span>
+            <span>I2C</span>
+            <span>3–5V</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="iot">
+          <div class="card-tag">IoT &amp; Sensor</div>
+          <h3>PCB for HTPA32x32D Sensor</h3>
+          <p>Interface board for the HTPA32x32D thermal sensor using an ESP32 over I2C, complete with a firmware flashing socket and UART interface for downstream processing.</p>
+          <div class="card-tech">
+            <span>ESP32</span>
+            <span>HTPA32x32D</span>
+            <span>I2C / UART</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="iot">
+          <div class="card-tag">IoT &amp; Automation</div>
+          <h3>PCB for Water Harvesting Devices</h3>
+          <p>Prototype controller for an atmospheric water harvesting device using STM32 Black Pill, controlling fan and compressor actuators with TDS, PZEM, and low-pressure sensors plus ESP32S Bluetooth.</p>
+          <div class="card-tech">
+            <span>STM32 Black Pill</span>
+            <span>ESP32S</span>
+            <span>Sensors &amp; Actuators</span>
           </div>
         </article>
       </div>
     </section>
 
-    <section id="kontak" class="section container contact">
-      <h2>Mari Bekerja Sama</h2>
-      <p>Punya ide proyek atau ingin berdiskusi? Kirim pesan melalui email atau media sosial di bawah ini.</p>
-      <a href="mailto:emailkamu@example.com" class="btn primary">emailkamu@example.com</a>
+    <section id="contact" class="section container contact">
+      <h2>Let's Work Together</h2>
+      <p>Have a hardware project, PCB design, or IoT prototype in mind? Feel free to reach out.</p>
+      <div class="contact-actions">
+        <a href="mailto:emailkamu@example.com" class="btn primary">emailkamu@example.com</a>
+      </div>
       <div class="socials">
         <a href="#" target="_blank" rel="noopener">GitHub</a>
         <a href="#" target="_blank" rel="noopener">LinkedIn</a>
@@ -97,7 +225,9 @@
   </main>
 
   <footer class="footer container">
-    <p>&copy; 2026 Nama Kamu. Dibuat dengan HTML &amp; CSS.</p>
+    <p>&copy; 2026 Muhammad Ikhwan Dwiyana. Built with HTML, CSS &amp; JavaScript.</p>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
